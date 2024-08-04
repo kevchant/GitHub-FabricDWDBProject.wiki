@@ -1,0 +1,10 @@
+Currently, the only certification that is relevant for Microsoft Fabric Data Warehouses is the ‘[Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/?WT.mc_id=DP-MVP-5004032)‘ certification. You must pass the [DP-600 exam](https://learn.microsoft.com/en-us/credentials/certifications/exams/dp-600/?WT.mc_id=DP-MVP-5004032) in order to gain this certification.
+
+As you can see in the [study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-600?WT.mc_id=DP-MVP-5004032) you need Data Warehouse for this exam, along with knowledge in other areas. However, at this moment in time you do not require knowledge about how to perform CI/CD for Data Warehouses using Database Projects.
+
+I published a [checklist for the DP-600 exam for Microsoft Fabric](https://www.kevinrchant.com/2024/01/10/checklist-for-the-beta-version-of-the-dp-600-beta-exam-for-microsoft-fabric/) to help prepare for this exam. In addition, I highly recommend using the [Fabric Career Hub](https://community.fabric.microsoft.com/t5/custom/page/page-id/CareerHubPage?ocid=fabric24_careerhub_fabric_careerhubblog_clp/?WT.mc_id=DP-MVP-5004032).
+
+Alternatively, you can look to complete the applied skill to [implement a data warehouse in Microsoft Fabric](https://learn.microsoft.com/en-us/credentials/applied-skills/work-with-data-warehouses-using-microsoft-fabric/?WT.mc_id=DP-MVP-5004032). To show you have expert knoeledge in this specific area.
+
+For those interested in GitHub certifications, GitHub has now made a [GitHub Actions certification](https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/about-github-certifications#github-actions-certification) available. To help with this, there is a [GitHub Actions collection](https://learn.microsoft.com/en-us/collections/n5p4a5z7keznp5/?WT.mc_id=DP-MVP-5004032) available in Microsoft Learn.
+
