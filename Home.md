@@ -1,6 +1,6 @@
 Welcome to the GitHub-FabricDWDBProject wiki!
 
-This is the wiki dedicated to the repository that you can use as a template to perform CI/CD deployments for Microsoft Fabric Data Warehouses. Based on a blog post I wrote called Based on a blog post I wrote called '[CI/CD for Microsoft Fabric Data Warehouses using GitHub Actions](https://www.kevinrchant.com/2024/08/01/ci-cd-for-microsoft-fabric-data-warehouses-using-github-actions/)'.
+This is the wiki dedicated to the repository that you can use as a template to perform CI/CD deployments for Microsoft Fabric Data Warehouses. Based on a blog post I wrote called '[CI/CD for Microsoft Fabric Data Warehouses using GitHub Actions](https://www.kevinrchant.com/2024/08/01/ci-cd-for-microsoft-fabric-data-warehouses-using-github-actions/)'.
 
 My intention is to build on this over time with any important information or significant links. For example, one thing I want to point out is that the quickest way to work with this [repository](https://bit.ly/3M5Wvnk) in GitHub is to [fork the repo](https://bit.ly/3M5Wvnk).
 
